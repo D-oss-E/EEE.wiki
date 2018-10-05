@@ -5,5 +5,5 @@ Welcome to the EEE wiki!
 #### hhhh
 `p`
 ```c
-include <stdio.h>
+#include <stdio.h>
 ```
