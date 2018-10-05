@@ -32,8 +32,9 @@ $ git reset --hard upstream/master
 $ ls
 $ git push origin develop -d\
 $ git push origin develop –f
-로 해결할 수 있었다.
 ```
+로 해결할 수 있었다.
+
 
 # 2)uftrace 프로젝트 소개
 
