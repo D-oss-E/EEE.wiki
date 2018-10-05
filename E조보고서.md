@@ -61,3 +61,28 @@ uftrace와 함께 해당 프로그램 실행한 후 실행 결과를 데이터�
 
 `dump`: 하위 레벨 추적 데이터를 표시한다.
 
+# uftrace osseu17 실습 설명
+
+기록된 데이터를 사용한다.
+'''Linux
+$ cd uftrace.data.nmap_nmap.org/
+'''
+
+기록된 cmdline을 확인한다.
+``'Linux
+# cmdline : uftrace record -t 5us -d uftrace.data.nmap_nmap.org ./nmap nmap.org 
+```
+
+중요하지않으니 무시하고 넘어간다.
+```Linux
+ [ 7673] | _GLOBAL__sub_I__ZN3DNS7Factory13progressiveIdE() {
+ 7.245 us [ 7673] | open();
+ 21.938 us [ 7673] | read();
+ 59.669 us [ 7673] | } /* _GLOBAL__sub_I__ZN3DNS7Factory13progressiveIdE */
+ 6.125 us [ 7673] | _GLOBAL__sub_I__Z16set_program_namePKc();
+ [ 7673] | _GLOBAL__sub_I_o() {
+ 5.718 us [ 7673] | NmapOps::NmapOps();
+```
+
+
+ 
