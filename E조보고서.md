@@ -64,12 +64,12 @@ uftrace와 함께 해당 프로그램 실행한 후 실행 결과를 데이터�
 # uftrace osseu17 실습 설명
 
 기록된 데이터를 사용한다.
-'''Linux
+```Linux
 $ cd uftrace.data.nmap_nmap.org/
-'''
+```
 
 기록된 cmdline을 확인한다.
-``'Linux
+```Linux
 # cmdline : uftrace record -t 5us -d uftrace.data.nmap_nmap.org ./nmap nmap.org 
 ```
 
