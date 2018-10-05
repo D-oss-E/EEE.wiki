@@ -21,6 +21,19 @@ pull -> commit -> push
 
 Rebase를 사용하여 보기 좋은 히스토리를 만든다. commit을 역사의 한단위 '블럭'이라 하고 블럭들의 모임을 'tree'라 할 때 내가 쌓은 블럭을 잠시 빼고 기준이 되는 tree를 최신 업데이트 한 후에 그 위에 다시 내 블럭을 쌓아 올릴 때 쓸 수 있다.
 
+## troubleshooting 사례 설명
+
+clone에서 Fork한 후 README 파일을 열어 각자의 이름을 저장하는 과정에서 도중에 clone의 파일이 바뀌어 문제가 있었다. 
+```c
+$ git remote –v
+$ git remote add upstream https://github.com/D-oss-E/EEE
+$ git fetch upstream master
+$ git reset --hard upstream/master
+$ ls
+$ git push origin develop -d\
+$ git push origin develop –f
+로 해결할 수 있었다.
+```
 
 # 2)uftrace 프로젝트 소개
 
