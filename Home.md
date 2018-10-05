@@ -3,6 +3,4 @@ Welcome to the EEE wiki!
 ## hhhh
 #### hhh
 -pppppp-
----c
 #include <stdio.h>
----
